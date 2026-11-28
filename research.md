@@ -33,7 +33,7 @@ layout: page
 - **[J9]** **Lalor, J. P.**, Levy, D. A., Jordan, H. S., Hu, W., Smirnova, J. K., & Yu, H. (2024). Evaluating expert-layperson agreement in identifying jargon terms in electronic health record notes: Observational study. *Journal of Medical Internet Research*, 26, e49704.
 - **[J8]** Levy, D. A., Jordan, H. S., **Lalor, J. P.**, Smirnova, J. K., Hu, W., Liu, W., & Yu, H. (2024). Individual factors that affect laypeople's understanding of definitions of medical jargon. *Health Policy and Technology*, 13(6), 100932.
 - **[J7]** **Lalor, J. P.**, & Rodriguez, P. (2023). py-irt: A scalable item response theory library for Python. *INFORMS Journal on Computing*, 35(1), 5–13.
-    - INFORMS ISS Design Science Award, 2025.
+    - 2024 INFORMS ISS Design Science Award (conferred Fall 2025).
 - **[J6]** Wowak, K. D., **Lalor, J. P.**, Somanchi, S., & Angst, C. M. (2023). Business analytics in healthcare: Past, present, and future trends. *Manufacturing & Service Operations Management*, 25(3), 975–995.
 - **[J5]** **Lalor, J. P.**, Wu, H., Mazor, K. M., & Yu, H. (2023). Evaluating the efficacy of NoteAid on EHR note comprehension among US Veterans through Amazon Mechanical Turk. *International Journal of Medical Informatics*, 172, 105006.
 - **[J4]** **Lalor, J. P.**, Hu, W., Tran, M., Wu, H., Mazor, K. M., & Yu, H. (2021). Evaluating the effectiveness of NoteAid in a community hospital setting: Randomized trial of electronic health record note comprehension interventions with patients. *Journal of Medical Internet Research*, 23(5), e26354.

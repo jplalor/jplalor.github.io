@@ -65,6 +65,7 @@ layout: page
 
 ## Additional Peer-Reviewed Conference and Workshop Proceedings
 
+- **[P33]** Meng, G.,† Gu, P., **Lalor, J. P.**, Liang, P., Chambers, E. W., & Chen, D. Z. (2027). VTRL-Med: Progressive Visual Refinement with Topology-Guided Regularization for Medical Image Clustering. Accepted for publication in *Proceedings of the 2027 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)*.
 - **[P32]** Pothugunta, K.,◇ & **Lalor, J. P.** (2026). Coherent but displaced: Measuring cultural representation validity in LLM deployment. In *Conference on Information Systems and Technology*.
 - **[P31]** Pothugunta, K.,◇ & **Lalor, J. P.** (2026, July). Carefully Considering Culture: Analyzing LLM Alignment in Single- and Multi-Cultural Settings using Cultural Consensus Theory. In *Findings of the Association for Computational Linguistics: ACL 2026* (pp. 26571–26582).
 - **[P30]** Meng, G.,† Gu, P., Liang, P., **Lalor, J. P.**, Chambers, E. W., & Chen, D. Z. (2026, June). TopoCL: Topological Contrastive Learning for Medical Imaging. In *Proceedings of the 2026 Computer Vision and Pattern Recognition Conference (CVPR)* (pp. 42681–42690).
@@ -107,7 +108,6 @@ layout: page
 
 ## Working Papers
 
-- **[12]** Meng, G.,† Gu, P., Liang, P., **Lalor, J. P.**, Chambers, E. W., & Chen, D. Z. VTRL-Med: Progressive visual refinement with topology-guided regularization for medical image clustering. <https://arxiv.org/abs/2610.32884>
 - **[11]** Batzner, J., Nelaturu, S. H., Stachura, D., …, **Lalor, J. P.**, …, & Choshen, L. (48 authors). Every Eval Ever: A unifying schema and community repository for AI evaluation results. <https://arxiv.org/abs/2606.14516>
 - **[10]** Ye, Y., Zhang, Z., Ma, T., …, **Lalor, J. P.**, …, & Chawla, N. V. (29 authors). LLMs4All: A review of large language models across academic disciplines. <https://arxiv.org/abs/2509.19580>
 - **[9]** Pothugunta, K.,◇ & **Lalor, J. P.** Digital representations of cross-cultural value structures: Evaluating consensus consistency across inference settings.
